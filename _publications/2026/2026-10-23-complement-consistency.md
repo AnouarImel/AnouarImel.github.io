@@ -2,7 +2,7 @@
 title: 'Do "True" and "False" Add Up to One? Complement Consistency in LLM-Agent Opinion Simulations'
 date: 2026-10-23
 selected: true
-pub_pre:        "(AAAI 2027 @ SocialSim) "
+pub_pre:        "AAAI 2027 @ SocialSim "
 pub_date: "2026"
 venue_short: "arXiv"
 cover:        assets/images/covers/figure-1.png
