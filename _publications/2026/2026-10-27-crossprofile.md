@@ -2,8 +2,7 @@
 title: "Rare, Relevant, and Still Wrong: How Memory Fails LLM Group Decisions"
 date: 2026-10-27
 selected: true
-pub: "arXiv preprint"
-pub_pre:        "(Submitted to AAAI 2027 @ WMAC) "
+pub: "AAAI 2027 @ Trust4RSI-Agent"
 pub_date: "2026"
 cover:          assets/images/covers/fig2.png
 venue_short: "arXiv"
