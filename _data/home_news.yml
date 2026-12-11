@@ -1,17 +1,17 @@
 
-- when: "2026"
+- when: "2026-12"
   title: "Truly honored to have received the Excellent International Student Award at UESTC, a top 1% distinction!"
 
-- when: "2026"
+- when: "2026-11"
   title: "Grateful to have received the Excellent Performance Award at UESTC, recognizing the top 2% of international students!"
 
-- when: "2026"
+- when: "2026-11"
   title: "Honored to have received the Academic Achievement Award at UESTC in recognition of academic and research excellence!"
 
-- when: "2026"
+- when: "2026-10"
   title: "Excited to serve as a reviewer for the Social Simulation with LLMs (SocialSim) Workshop at AAAI 2027!"
 
-- when: "2026"
+- when: "2026-10"
   title: "Pleased to serve as a reviewer for the TEA-OS Workshop at AAAI 2027!"
 
 - when: "2026-09"
@@ -21,7 +21,7 @@
   title: "Thrilled to share that our paper MOES-Pred was accepted at ICML 2026!"
   url: "https://proceedings.mlr.press/v306/hou26f.html"
 
-- when: "2026"
+- when: "2026-07"
   title: "Excited to share that our paper DyG-Pred has been published in IEEE Transactions on Knowledge and Data Engineering (TKDE)!"
   url: "https://doi.org/10.1109/TKDE.2026.3715213"
 
